@@ -37,3 +37,4 @@ Ik had aangeven dat de buttons niet gelijk lopen (uitlijnen), dat komt doordat e
 
 Ze hadden als feedback gegeven dat de button niet per se in het kader moet bij de tekst. Ik moet experimenteren wat het beste is, op het kader of eronder. 
 
+### Detailpagina
