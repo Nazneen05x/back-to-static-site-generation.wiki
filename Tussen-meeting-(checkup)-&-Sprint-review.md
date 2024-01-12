@@ -19,5 +19,8 @@ Vandaag had ik een sprint review samen met mijn teamleden, de opdrachtgever (Cha
 
 ### Vraag:
 
-* 
+* Tijdens de sprint review van sprint 16,  gaf Charley aan dat ze misschien een introtekst wil voor de artikelen pagina, ze zou deze nog schrijven. Ik heb haar vandaag weer nagevraagd of de introtekst nog komt of als ze die nog wilt op de artikelen homepagina.
+ 
+
+
 
