@@ -27,7 +27,7 @@ Charley gaf aan dat ze het nog wilde en dat ze de introtekst gaat schrijven. Ze 
 
 Na de sprint review heb ik gelijk de introtekst van Charley ontvangen via Teams.
 
-<img width="700" alt="Scherm­afbeelding 2024-01-12 om 02 16 14" src="https://github.com/Nazneen05x/back-to-static-site-generation/assets/112861261/53d57068-ad55-47a3-83e3-e4e9a9c6c0d3">
+<img width="500" alt="Scherm­afbeelding 2024-01-12 om 02 16 14" src="https://github.com/Nazneen05x/back-to-static-site-generation/assets/112861261/53d57068-ad55-47a3-83e3-e4e9a9c6c0d3">
 
 
 
