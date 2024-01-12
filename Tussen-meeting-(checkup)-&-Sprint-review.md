@@ -42,3 +42,9 @@ Ik had eerst de artikelen homepagina gepresenteerd, ik had verteld dat ik de fee
 Ze hadden als feedback gegeven dat de button niet per se in het kader moet bij de tekst. Ik moet experimenteren wat het beste is, op het kader of eronder. 
 
 ### Detailpagina
+
+Ik had alvast een klein begin gemaakt van de detailpagina, die heb ik laten zien. Ik heb wat feedback ontvangen.
+
+1. De tekstlengte (regellengte): 10-12 woorden per regel.
+2. Responsive maken.
+3. Prototype als leidraad houden, hoef niet echt hetzelfde uit te zien. 
