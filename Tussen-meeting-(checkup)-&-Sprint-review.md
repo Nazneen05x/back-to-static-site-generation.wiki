@@ -9,7 +9,9 @@ Ik had in sprint 16 een user test uitgevoerd om er achter te komen of er headers
 
 Marwa, Marco en ik hadden een gezonde discussie over de extra header op de homepagina. Marco en ik zijn het met elkaar eens dat er geen extra header nodig is voor op de homepagina, omdat de hexon navigatie duidelijk is en uit mijn test die ik ieder had uitgevoerd bleek dat het nodig is.  Marwa is het daar niet mee eens en gaf aan dat het beter is voor de opdrachtgever om snel iets te vinden, in plaats van om naar beneden te scrollen. 
 
-We hebben dit besproken met de opdrachtgever (Charley), we hebben besloten om weer een user test uit te voeren om achter te komen of er een extra header nodig is voor op de homepagina.
+### Antwoord vraag:
+
+We hebben dit besproken met de opdrachtgever (Charley). Charley vond het moeilijk om een beslissing (mening) te geven, want ze weet niet wat het beste is voor de eindgebruiker. We hebben besloten om weer een user test uit te voeren om achter te komen of er een extra header nodig is voor op de homepagina.
 
 ## Sprint review 👥
 
