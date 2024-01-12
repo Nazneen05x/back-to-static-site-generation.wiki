@@ -1,2 +1,12 @@
-## Tussen meeting (checkup)
+## Tussen meeting (checkup) 
 `13-12-2023`
+
+Vandaag hadden we een Tussen meeting (check up) met onze opdrachtgever (Charley). We hadden wat vragen en ideeën bedacht die we vandaag aan opdrachtgever (Charley) hebben gesteld (gedeeld).  
+
+Ik had maar één vraag voor de opdrachtgever (Charley) dat ik wilde weten en dat was over de header op de homepagina.
+
+Ik had in sprint 16 een user test uitgevoerd om er achter te komen of er headers nodig zijn op alle pagina’s. Uit mijn user test bleek dat er geen header nodig is voor op de homepagina maar wel voor de andere pagina’s.
+
+Marwa, Marco en ik hadden een gezonde discussie over de extra header op de homepagina. Marco en ik zijn het met elkaar eens dat er geen extra header nodig is voor op de homepagina, omdat de hexon navigatie duidelijk is en uit mijn test die ik ieder had uitgevoerd bleek dat het nodig is.  Marwa is het daar niet mee eens en gaf aan dat het beter is voor de opdrachtgever om snel iets te vinden, in plaats van om naar beneden te scrollen. 
+
+We hebben dit besproken met de opdrachtgever (Charley), we hebben besloten om weer een user test uit te voeren om achter te komen of er een extra header nodig is voor op de homepagina.
