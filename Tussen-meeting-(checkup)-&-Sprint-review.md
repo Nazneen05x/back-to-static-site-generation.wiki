@@ -26,3 +26,9 @@ Vandaag had ik een sprint review samen met mijn teamleden, de opdrachtgever (Cha
 Charley gaf aan dat ze het nog wilde en dat ze de introtekst gaat schrijven. Ze was het vergeten en ik had er ook niet meer aan gedacht, pas later weer.
 
 ### Feedback: Artikelen homepagina en detailpagina
+
+### Artikelen homepagina
+
+Ik had eerst de artikelen homepagina gepresenteerd, ik had verteld dat ik de feedback heb verwerkt die ik in sprint 16 had ontvangen tijdens de sprint review. 
+
+* Lees meer button
