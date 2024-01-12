@@ -31,4 +31,9 @@ Charley gaf aan dat ze het nog wilde en dat ze de introtekst gaat schrijven. Ze 
 
 Ik had eerst de artikelen homepagina gepresenteerd, ik had verteld dat ik de feedback heb verwerkt die ik in sprint 16 had ontvangen tijdens de sprint review. 
 
-* Lees meer button
+Lees meer button:
+
+Ik had aangeven dat de buttons niet gelijk lopen (uitlijnen), dat komt doordat er lange teksten en korte teksten zijn. Ik had aangeven dat ik dit nog ga navragen hoe ik dit kan verbeteren.
+
+Ze hadden als feedback gegeven dat de button niet per se in het kader moet bij de tekst. Ik moet experimenteren wat het beste is, op het kader of eronder. 
+
