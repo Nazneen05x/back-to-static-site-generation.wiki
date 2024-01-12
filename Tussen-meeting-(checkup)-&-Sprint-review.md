@@ -48,3 +48,13 @@ Ik had alvast een klein begin gemaakt van de detailpagina, die heb ik laten zien
 1. De tekstlengte (regellengte): 10-12 woorden per regel.
 2. Responsive maken.
 3. Prototype als leidraad houden, hoef niet echt hetzelfde uit te zien. 
+
+### Sprint 18
+
+### TO DO
+
+* Artikelen homepagina en detailpagina responsive maken
+* Content (teksten en img) in Hygraph zetten.
+* detailpagina's afmaken.
+* Introtekst implementeren op de Artikelen homepagina (Hygraph)
+
