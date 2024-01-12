@@ -21,6 +21,6 @@ Vandaag had ik een sprint review samen met mijn teamleden, de opdrachtgever (Cha
 
 * Tijdens de sprint review van sprint 16,  gaf Charley aan dat ze misschien een introtekst wil voor de artikelen pagina, ze zou deze nog schrijven. Ik heb haar vandaag weer nagevraagd of de introtekst nog komt of als ze die nog wilt op de artikelen homepagina.
  
+### Antwoord:
 
-
-
+Charley gaf aan dat ze het nog wilde en dat ze de introtekst gaat schrijven. Ze was het vergeten en ik had er ook niet meer aan gedacht, pas later weer.
