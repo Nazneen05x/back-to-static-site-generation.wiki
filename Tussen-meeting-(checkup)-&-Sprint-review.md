@@ -14,3 +14,7 @@ We hebben dit besproken met de opdrachtgever (Charley), we hebben besloten om we
 ## Sprint review 👥
 
 `21-12-2023`
+
+Vandaag had ik een sprint review samen met mijn teamleden, de opdrachtgever (Charley) en met de man van onze opdrachtgever (Charley). Ik heb de artikelen homepagina en een begin van de detailpagina laten zien aan iedereen.  Ik heb wat feedback ontvangen voor wat aanpassingen aan de pagina.
+
+
