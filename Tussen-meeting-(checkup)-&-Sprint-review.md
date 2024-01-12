@@ -62,4 +62,5 @@ Ik had alvast een klein begin gemaakt van de detailpagina, die heb ik laten zien
 * Content (teksten en img) in Hygraph zetten.
 * detailpagina's afmaken.
 * Introtekst implementeren op de Artikelen homepagina (Hygraph)
+* De hele website klaar maken voor de release. 
 
