@@ -17,6 +17,7 @@ De CSS Animation properties (elementen), die ik heb geleerd voor het maken van a
 * Rotate
 * Scale:
 
+## Creative coding:
 
 ## LinkedIn:
 
