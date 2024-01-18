@@ -19,6 +19,10 @@ De CSS Animation properties (elementen), die ik heb geleerd voor het maken van a
 
 ## Creative coding:
 
+
+Wat ik heb geleerd tijdens de CSS challenge, heb ik toegepast op mijn creatieve coding opdracht, ik heb de tekst geanimeerd. 
+
+
 ## LinkedIn:
 
 <img width="600" alt="Scherm­afbeelding 2024-01-18 om 09 56 29" src="https://github.com/Nazneen05x/back-to-static-site-generation/assets/112861261/7886e672-d960-4691-be11-51bca64c77b1">
