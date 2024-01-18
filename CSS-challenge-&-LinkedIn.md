@@ -22,6 +22,8 @@ De CSS Animation properties (elementen), die ik heb geleerd voor het maken van a
 
 Wat ik heb geleerd tijdens de CSS challenge, heb ik toegepast op mijn creatieve coding opdracht, ik heb de tekst geanimeerd. 
 
+> Bekijk hier de opdracht: https://back-to-static-creative-coding-red.vercel.app/header
+
 <img width="400" alt="Scherm­afbeelding 2023-12-14 om 23 43 07" src="https://github.com/Nazneen05x/back-to-static-creative-coding/assets/112861261/4b6aec11-7d3b-410a-8803-ec9e758d746e">
 
 
