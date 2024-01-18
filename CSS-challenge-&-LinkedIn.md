@@ -2,10 +2,12 @@
 
 <img width="600" alt="Scherm­afbeelding 2024-01-18 om 09 59 30" src="https://github.com/Nazneen05x/back-to-static-site-generation/assets/112861261/a2c1049c-a943-4237-a607-feda28d5dbb2">
 
+De CSS Animation properties (elementen), die ik heb geleerd voor het maken van animaties: 
 
 * animation-name:
 * animation-duration:
 * animation-iteration-count:
+* animation-timing-function:
 
 
 ## LinkedIn:
