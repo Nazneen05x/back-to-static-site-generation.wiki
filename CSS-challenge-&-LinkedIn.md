@@ -13,6 +13,10 @@ De CSS Animation properties (elementen), die ik heb geleerd voor het maken van a
 * animation-iteration-count:
 * animation-timing-function:
 
+* @keyframes
+* Rotate
+* Scale:
+
 
 ## LinkedIn:
 
